@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Vayomeie — Premium Collection</title>
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#">
+          <img src="assets/logo.png" alt="Vayomeie logo" width="160">
+        </a>
+        <nav class="nav">
+          <a href="#catalog">Catalog</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1>Timeless pieces. Refined details.</h1>
+            <p>Curated collection — same products, elevated presentation.</p>
+            <a class="btn" href="#catalog">Explore Collection</a>
+          </div>
+          <div class="hero-image" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-grid">
+          <article class="product-card" data-name="A-Line Motif Printed Maxi Dress (Black)" data-price="₹2,499" data-desc="Hand-printed A-line maxi dress.">
+            <img src="assets/product-a1.jpg" alt="A-Line Motif Printed Maxi Dress (Black)">
+            <div class="card-body">
+              <h3>A-Line Motif Printed Maxi Dress</h3>
+              <p class="price">₹2,499</p>
+              <button class="btn view-product">View</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="Halter Neck Tiered Dress (Cream-Elephant)" data-price="₹2,499" data-desc="Breezy halter neck with tiered hem.">
+            <img src="assets/product-h1.jpg" alt="Halter Neck Tiered Dress (Cream-Elephant)">
+            <div class="card-body">
+              <h3>Halter Neck Tiered Dress</h3>
+              <p class="price">₹2,499</p>
+              <button class="btn view-product">View</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-name="V-Neck Front-Slit Aline Dress (Teal Blue Pomegranate)" data-price="₹2,499" data-desc="Flowing aline silhouette with hand-finished slit.">
+            <img src="assets/product-v1.jpg" alt="V-Neck Front-Slit Aline Dress (Teal Blue Pomegranate)">
+            <div class="card-body">
+              <h3>V-Neck Front-Slit Aline Dress</h3>
+              <p class="price">₹2,499</p>
+              <button class="btn view-product">View</button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="about container">
+        <h2 class="section-title">About Vayomeie</h2>
+        <p>We refine everyday essentials into premium wardrobe anchors — thoughtful materials, considered cuts, and enduring design.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Vayomeie. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <!-- Product modal -->
+    <div id="product-modal" class="modal" aria-hidden="true">
+      <div class="modal-dialog">
+        <button class="modal-close" aria-label="Close">×</button>
+        <div class="modal-content">
+          <img id="modal-image" src="https://via.placeholder.com/600x600?text=Product" alt="">
+          <div class="modal-info">
+            <h3 id="modal-name">Product Name</h3>
+            <p id="modal-desc">Product description</p>
+            <p id="modal-price" class="price">$0</p>
+            <button class="btn">Add to cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/scripts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+/* Basic reset and variables */
+:root{
+  --bg:#ffffff;
+  --text:#111;
+  --muted:#666;
+  --accent:#111;
+  --container:1200px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+.container{max-width:var(--container);margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-header{border-bottom:1px solid #eee;background:#fff}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo svg{display:block}
+.nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+
+/* Hero */
+.hero{padding:64px 0}
+.hero-inner{display:flex;gap:40px;align-items:center}
+.hero-text{flex:1}
+.hero-text h1{font-family:Georgia, 'Times New Roman', serif;font-size:44px;margin:0 0 10px}
+.hero-text p{color:var(--muted);margin:0 0 18px}
+.hero-image{flex:1;height:360px;background-image:linear-gradient(135deg,#efefef,#ddd);border-radius:8px}
+
+.section-title{font-family:Georgia, 'Times New Roman', serif;font-size:28px;margin:40px 0 18px}
+
+/* Products grid */
+.products-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.product-card{background:#fff;border:1px solid #f0f0f0;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.product-card img{width:100%;height:320px;object-fit:cover}
+.card-body{padding:14px}
+.card-body h3{margin:0 0 8px;font-size:18px}
+.price{color:var(--accent);font-weight:700}
+.btn{display:inline-block;background:#111;color:#fff;padding:10px 16px;border-radius:6px;text-decoration:none;border:none;cursor:pointer}
+
+/* Modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.5);padding:20px}
+.modal[aria-hidden="false"]{display:flex}
+.modal-dialog{background:#fff;border-radius:8px;max-width:900px;width:100;overflow:hidden}
+.modal-content{display:flex;gap:20px}
+.modal-content img{width:420px;height:420px;object-fit:cover}
+.modal-info{padding:20px}
+.modal-close{position:absolute;right:24px;top:24px;background:transparent;border:0;font-size:28px;cursor:pointer}
+
+/* Footer */
+.site-footer{border-top:1px solid #eee;padding:28px 0;text-align:center;color:var(--muted)}
+
+@media (max-width:800px){
+  .hero-inner{flex-direction:column}
+  .hero-image{height:240px}
+  .modal-content{flex-direction:column}
+  .modal-content img{width:100%;height:320px}
+}
